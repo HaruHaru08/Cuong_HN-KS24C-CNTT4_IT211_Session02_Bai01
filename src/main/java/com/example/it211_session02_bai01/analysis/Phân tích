@@ -1,0 +1,6 @@
+-Do trong phương thức getProducts() đang khai báo kiểu trả về là String kết thúc bằng câu lệnh
+bằng 'return products.toString();'.Với việc khai báo kiểu trả về là String và kết thúc câu lệnh
+bằng việc ép kiểu thì nó đã làm mất cơ chế tự động chuyển đổi sang JSON của Spring Boot dấn đến
+Spring Boot đã gửi thẳng chuỗi đó về phía client thay vì là chuỗi JSON khiến cho phía client không
+thể thông dịch được vì nó không phải là chuỗi JSON vì thế mà phía client đã không thể nhận được dữ liệu
+sản phẩm.
